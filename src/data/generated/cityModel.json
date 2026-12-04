@@ -1,0 +1,1587 @@
+{
+ "generatedAt": "2026-12-04",
+ "source": "OpenStreetMap contributors (ODbL), Overpass API extract",
+ "bbox": [
+  65.36,
+  44.76,
+  65.64,
+  44.93
+ ],
+ "calibration": {
+  "cityPopulation": 352000,
+  "m2PerResident": 25.1,
+  "perCapita": {
+   "kw": 0.52,
+   "water": 0.21,
+   "trips": 0.13
+  }
+ },
+ "totals": {
+  "population": 352001,
+  "buildings": 43349,
+  "floorArea": 13824374,
+  "energyMW": 250,
+  "waterM3": 99569,
+  "peakTrips": 75001,
+  "roadLaneKm": 628.7,
+  "constructionBuildings": 39,
+  "constructionResidents": 4266
+ },
+ "districts": [
+  {
+   "id": "ortalyk",
+   "name": {
+    "kk": "Орталық",
+    "ru": "Центр",
+    "en": "City Centre"
+   },
+   "bank": "right",
+   "center": [
+    65.50696,
+    44.84993
+   ],
+   "anchor": [
+    65.5035,
+    44.8425
+   ],
+   "areaKm2": 11.65,
+   "buildings": 7509,
+   "byClass": {
+    "r": 6957,
+    "m": 490,
+    "e": 26,
+    "h": 5,
+    "i": 8,
+    "p": 23,
+    "c": 0
+   },
+   "floorArea": 2753079,
+   "resFloorArea": 1495230,
+   "population": 59504,
+   "energyMW": 47.43,
+   "waterM3": 18675,
+   "peakTrips": 15091,
+   "roadLaneKm": 106.6,
+   "maxHeight": 29,
+   "constructionBuildings": 0,
+   "constructionResidents": 0,
+   "infra": {
+    "rail_station": 1,
+    "supermarket": 7,
+    "bus_station": 1,
+    "school": 14,
+    "stadium": 3,
+    "mall": 7,
+    "park": 14,
+    "university": 2,
+    "police": 1,
+    "kindergarten": 1,
+    "hospital": 3,
+    "fire_station": 1,
+    "substation": 2
+   },
+   "neighbors": [
+    "akmeshit",
+    "merey",
+    "shugyla",
+    "nauryz"
+   ],
+   "distToCenterKm": 0.87,
+   "waterSourceKm": 13.53
+  },
+  {
+   "id": "akmeshit",
+   "name": {
+    "kk": "Ақмешіт",
+    "ru": "Акмечеть",
+    "en": "Akmeshit"
+   },
+   "bank": "right",
+   "center": [
+    65.47327,
+    44.86072
+   ],
+   "anchor": [
+    65.46862,
+    44.8533
+   ],
+   "areaKm2": 6.04,
+   "buildings": 3241,
+   "byClass": {
+    "r": 3016,
+    "m": 222,
+    "e": 2,
+    "h": 1,
+    "i": 0,
+    "p": 0,
+    "c": 0
+   },
+   "floorArea": 1270645,
+   "resFloorArea": 664722,
+   "population": 26453,
+   "energyMW": 22.25,
+   "waterM3": 8608,
+   "peakTrips": 7256,
+   "roadLaneKm": 31.7,
+   "maxHeight": 16,
+   "constructionBuildings": 0,
+   "constructionResidents": 0,
+   "infra": {
+    "university": 1,
+    "fire_station": 1,
+    "school": 5,
+    "hospital": 1,
+    "kindergarten": 2,
+    "power_plant": 1
+   },
+   "neighbors": [
+    "ortalyk",
+    "merey",
+    "kyzylzharma"
+   ],
+   "distToCenterKm": 3.13,
+   "waterSourceKm": 10.7
+  },
+  {
+   "id": "merey",
+   "name": {
+    "kk": "Мерей",
+    "ru": "Мерей",
+    "en": "Merey"
+   },
+   "bank": "right",
+   "center": [
+    65.4758,
+    44.8438
+   ],
+   "anchor": [
+    65.46578,
+    44.84699
+   ],
+   "areaKm2": 1.38,
+   "buildings": 821,
+   "byClass": {
+    "r": 767,
+    "m": 48,
+    "e": 1,
+    "h": 2,
+    "i": 0,
+    "p": 3,
+    "c": 0
+   },
+   "floorArea": 418109,
+   "resFloorArea": 292794,
+   "population": 11652,
+   "energyMW": 7.86,
+   "waterM3": 3189,
+   "peakTrips": 2248,
+   "roadLaneKm": 21.7,
+   "maxHeight": 29,
+   "constructionBuildings": 0,
+   "constructionResidents": 0,
+   "infra": {
+    "fire_station": 1,
+    "mall": 1,
+    "supermarket": 5,
+    "school": 4,
+    "kindergarten": 1,
+    "hospital": 2
+   },
+   "neighbors": [
+    "ortalyk",
+    "akmeshit"
+   ],
+   "distToCenterKm": 2.19,
+   "waterSourceKm": 12.12
+  },
+  {
+   "id": "shugyla",
+   "name": {
+    "kk": "Шұғыла",
+    "ru": "Шугыла",
+    "en": "Shugyla"
+   },
+   "bank": "right",
+   "center": [
+    65.52936,
+    44.83219
+   ],
+   "anchor": [
+    65.53238,
+    44.83468
+   ],
+   "areaKm2": 5.79,
+   "buildings": 3243,
+   "byClass": {
+    "r": 3013,
+    "m": 199,
+    "e": 14,
+    "h": 6,
+    "i": 4,
+    "p": 7,
+    "c": 0
+   },
+   "floorArea": 1580553,
+   "resFloorArea": 1061445,
+   "population": 42241,
+   "energyMW": 28.88,
+   "waterM3": 11722,
+   "peakTrips": 8403,
+   "roadLaneKm": 37.7,
+   "maxHeight": 29,
+   "constructionBuildings": 0,
+   "constructionResidents": 0,
+   "infra": {
+    "school": 8,
+    "bus_station": 1,
+    "fire_station": 1,
+    "supermarket": 6,
+    "kindergarten": 2,
+    "hospital": 5,
+    "university": 3,
+    "mall": 1,
+    "substation": 1
+   },
+   "neighbors": [
+    "ortalyk",
+    "saulet",
+    "nauryz"
+   ],
+   "distToCenterKm": 2.34,
+   "waterSourceKm": 16.13
+  },
+  {
+   "id": "saulet",
+   "name": {
+    "kk": "Сәулет",
+    "ru": "Саулет",
+    "en": "Saulet"
+   },
+   "bank": "right",
+   "center": [
+    65.53612,
+    44.81542
+   ],
+   "anchor": [
+    65.54244,
+    44.8126
+   ],
+   "areaKm2": 5.03,
+   "buildings": 2756,
+   "byClass": {
+    "r": 2658,
+    "m": 92,
+    "e": 1,
+    "h": 2,
+    "i": 1,
+    "p": 2,
+    "c": 0
+   },
+   "floorArea": 946669,
+   "resFloorArea": 658534,
+   "population": 26207,
+   "energyMW": 17.65,
+   "waterM3": 7068,
+   "peakTrips": 5101,
+   "roadLaneKm": 30.7,
+   "maxHeight": 29,
+   "constructionBuildings": 0,
+   "constructionResidents": 0,
+   "infra": {
+    "supermarket": 1,
+    "park": 10,
+    "school": 2,
+    "mall": 1
+   },
+   "neighbors": [
+    "shugyla",
+    "arai",
+    "sayakhat",
+    "syrdariya"
+   ],
+   "distToCenterKm": 3.96,
+   "waterSourceKm": 17.74
+  },
+  {
+   "id": "arai",
+   "name": {
+    "kk": "Арай",
+    "ru": "Арай",
+    "en": "Aray"
+   },
+   "bank": "right",
+   "center": [
+    65.50594,
+    44.80864
+   ],
+   "anchor": [
+    65.50293,
+    44.79985
+   ],
+   "areaKm2": 5.22,
+   "buildings": 2412,
+   "byClass": {
+    "r": 2368,
+    "m": 40,
+    "e": 2,
+    "h": 1,
+    "i": 0,
+    "p": 1,
+    "c": 0
+   },
+   "floorArea": 747037,
+   "resFloorArea": 598454,
+   "population": 23816,
+   "energyMW": 14.37,
+   "waterM3": 5765,
+   "peakTrips": 3971,
+   "roadLaneKm": 16.2,
+   "maxHeight": 29,
+   "constructionBuildings": 0,
+   "constructionResidents": 0,
+   "infra": {
+    "hospital": 1,
+    "supermarket": 1,
+    "university": 1,
+    "mall": 1,
+    "park": 1
+   },
+   "neighbors": [
+    "saulet",
+    "syrdariya"
+   ],
+   "distToCenterKm": 3.77,
+   "waterSourceKm": 16.61
+  },
+  {
+   "id": "sayakhat",
+   "name": {
+    "kk": "Саяхат",
+    "ru": "Саяхат",
+    "en": "Sayakhat"
+   },
+   "bank": "right",
+   "center": [
+    65.54885,
+    44.79905
+   ],
+   "anchor": [
+    65.54898,
+    44.80074
+   ],
+   "areaKm2": 4.24,
+   "buildings": 1230,
+   "byClass": {
+    "r": 1162,
+    "m": 68,
+    "e": 0,
+    "h": 0,
+    "i": 0,
+    "p": 0,
+    "c": 0
+   },
+   "floorArea": 437902,
+   "resFloorArea": 193801,
+   "population": 7712,
+   "energyMW": 7.45,
+   "waterM3": 2840,
+   "peakTrips": 2555,
+   "roadLaneKm": 0,
+   "maxHeight": 10,
+   "constructionBuildings": 0,
+   "constructionResidents": 0,
+   "infra": {
+    "fire_station": 1
+   },
+   "neighbors": [
+    "saulet",
+    "koktobe",
+    "syrdariya",
+    "tasboget",
+    "belkol"
+   ],
+   "distToCenterKm": 6.01,
+   "waterSourceKm": 19.71
+  },
+  {
+   "id": "koktobe",
+   "name": {
+    "kk": "Көктөбе",
+    "ru": "Коктобе",
+    "en": "Koktobe"
+   },
+   "bank": "right",
+   "center": [
+    65.53574,
+    44.77471
+   ],
+   "anchor": [
+    65.53108,
+    44.77981
+   ],
+   "areaKm2": 3.45,
+   "buildings": 691,
+   "byClass": {
+    "r": 555,
+    "m": 127,
+    "e": 2,
+    "h": 0,
+    "i": 6,
+    "p": 1,
+    "c": 0
+   },
+   "floorArea": 679060,
+   "resFloorArea": 317737,
+   "population": 12645,
+   "energyMW": 11.25,
+   "waterM3": 4481,
+   "peakTrips": 3608,
+   "roadLaneKm": 15.4,
+   "maxHeight": 29,
+   "constructionBuildings": 0,
+   "constructionResidents": 0,
+   "infra": {
+    "substation": 1,
+    "fire_station": 1,
+    "supermarket": 1,
+    "park": 1,
+    "hospital": 1
+   },
+   "neighbors": [
+    "sayakhat",
+    "syrdariya",
+    "tasboget"
+   ],
+   "distToCenterKm": 7.95,
+   "waterSourceKm": 21.01
+  },
+  {
+   "id": "syrdariya",
+   "name": {
+    "kk": "Сырдария",
+    "ru": "Сырдарья",
+    "en": "Syrdariya"
+   },
+   "bank": "right",
+   "center": [
+    65.52342,
+    44.79102
+   ],
+   "anchor": [
+    65.52469,
+    44.78961
+   ],
+   "areaKm2": 3.6,
+   "buildings": 1561,
+   "byClass": {
+    "r": 1479,
+    "m": 75,
+    "e": 2,
+    "h": 1,
+    "i": 0,
+    "p": 4,
+    "c": 0
+   },
+   "floorArea": 721463,
+   "resFloorArea": 433888,
+   "population": 17267,
+   "energyMW": 12.99,
+   "waterM3": 5263,
+   "peakTrips": 3908,
+   "roadLaneKm": 38.8,
+   "maxHeight": 39,
+   "constructionBuildings": 0,
+   "constructionResidents": 0,
+   "infra": {
+    "school": 7,
+    "supermarket": 1,
+    "kindergarten": 2,
+    "park": 5,
+    "hospital": 1,
+    "mall": 1
+   },
+   "neighbors": [
+    "saulet",
+    "arai",
+    "sayakhat",
+    "koktobe"
+   ],
+   "distToCenterKm": 5.94,
+   "waterSourceKm": 18.99
+  },
+  {
+   "id": "titov",
+   "name": {
+    "kk": "Титов",
+    "ru": "Титов",
+    "en": "Titov"
+   },
+   "bank": "right",
+   "center": [
+    65.43469,
+    44.87813
+   ],
+   "anchor": [
+    65.45338,
+    44.88018
+   ],
+   "areaKm2": 10.53,
+   "buildings": 1639,
+   "byClass": {
+    "r": 1538,
+    "m": 91,
+    "e": 3,
+    "h": 2,
+    "i": 4,
+    "p": 1,
+    "c": 0
+   },
+   "floorArea": 486977,
+   "resFloorArea": 219609,
+   "population": 8739,
+   "energyMW": 8.13,
+   "waterM3": 3249,
+   "peakTrips": 2636,
+   "roadLaneKm": 14,
+   "maxHeight": 16,
+   "constructionBuildings": 0,
+   "constructionResidents": 0,
+   "infra": {
+    "university": 2,
+    "school": 2,
+    "park": 1,
+    "substation": 1
+   },
+   "neighbors": [
+    "akmeshit",
+    "kyzylzharma"
+   ],
+   "distToCenterKm": 6.72,
+   "waterSourceKm": 7.13
+  },
+  {
+   "id": "tasboget",
+   "name": {
+    "kk": "Тасбөгет",
+    "ru": "Тасбогет",
+    "en": "Tasboget"
+   },
+   "bank": "right",
+   "center": [
+    65.56379,
+    44.77293
+   ],
+   "anchor": [
+    65.5583,
+    44.7743
+   ],
+   "areaKm2": 8.53,
+   "buildings": 3971,
+   "byClass": {
+    "r": 3873,
+    "m": 91,
+    "e": 5,
+    "h": 2,
+    "i": 0,
+    "p": 0,
+    "c": 0
+   },
+   "floorArea": 780934,
+   "resFloorArea": 552914,
+   "population": 22004,
+   "energyMW": 14.47,
+   "waterM3": 5848,
+   "peakTrips": 4169,
+   "roadLaneKm": 20.5,
+   "maxHeight": 13,
+   "constructionBuildings": 0,
+   "constructionResidents": 0,
+   "infra": {
+    "police": 1,
+    "school": 3,
+    "park": 1
+   },
+   "neighbors": [
+    "sayakhat",
+    "koktobe"
+   ],
+   "distToCenterKm": 9.08,
+   "waterSourceKm": 22.61
+  },
+  {
+   "id": "belkol",
+   "name": {
+    "kk": "Белкөл",
+    "ru": "Белколь",
+    "en": "Belkol"
+   },
+   "bank": "right",
+   "center": [
+    65.58313,
+    44.81169
+   ],
+   "anchor": [
+    65.5892,
+    44.81396
+   ],
+   "areaKm2": 3.07,
+   "buildings": 388,
+   "byClass": {
+    "r": 377,
+    "m": 9,
+    "e": 2,
+    "h": 0,
+    "i": 0,
+    "p": 0,
+    "c": 0
+   },
+   "floorArea": 132186,
+   "resFloorArea": 96579,
+   "population": 3843,
+   "energyMW": 2.36,
+   "waterM3": 966,
+   "peakTrips": 674,
+   "roadLaneKm": 67.8,
+   "maxHeight": 10,
+   "constructionBuildings": 0,
+   "constructionResidents": 0,
+   "infra": {
+    "police": 1,
+    "rail_station": 2,
+    "school": 1
+   },
+   "neighbors": [
+    "sayakhat",
+    "saulet"
+   ],
+   "distToCenterKm": 7.15,
+   "waterSourceKm": 20.89
+  },
+  {
+   "id": "kyzylzharma",
+   "name": {
+    "kk": "Қызылжарма",
+    "ru": "Кызылжарма",
+    "en": "Kyzylzharma"
+   },
+   "bank": "right",
+   "center": [
+    65.48292,
+    44.88846
+   ],
+   "anchor": [
+    65.4683,
+    44.88702
+   ],
+   "areaKm2": 11.37,
+   "buildings": 5069,
+   "byClass": {
+    "r": 4968,
+    "m": 71,
+    "e": 1,
+    "h": 1,
+    "i": 0,
+    "p": 0,
+    "c": 28
+   },
+   "floorArea": 938808,
+   "resFloorArea": 714354,
+   "population": 28428,
+   "energyMW": 17.91,
+   "waterM3": 7102,
+   "peakTrips": 5100,
+   "roadLaneKm": 24,
+   "maxHeight": 13,
+   "constructionBuildings": 28,
+   "constructionResidents": 739,
+   "infra": {
+    "police": 1,
+    "power_plant": 1,
+    "substation": 1,
+    "kindergarten": 1,
+    "hospital": 1
+   },
+   "neighbors": [
+    "akmeshit",
+    "karauyltobe"
+   ],
+   "distToCenterKm": 5.36,
+   "waterSourceKm": 9.75
+  },
+  {
+   "id": "karauyltobe",
+   "name": {
+    "kk": "Қарауылтөбе",
+    "ru": "Караултобе",
+    "en": "Karauyltobe"
+   },
+   "bank": "right",
+   "center": [
+    65.51677,
+    44.88455
+   ],
+   "anchor": [
+    65.52445,
+    44.90584
+   ],
+   "areaKm2": 6.79,
+   "buildings": 1048,
+   "byClass": {
+    "r": 1037,
+    "m": 10,
+    "e": 1,
+    "h": 0,
+    "i": 0,
+    "p": 0,
+    "c": 0
+   },
+   "floorArea": 195273,
+   "resFloorArea": 156012,
+   "population": 6209,
+   "energyMW": 3.65,
+   "waterM3": 1483,
+   "peakTrips": 1010,
+   "roadLaneKm": 9.4,
+   "maxHeight": 10,
+   "constructionBuildings": 0,
+   "constructionResidents": 0,
+   "infra": {},
+   "neighbors": [
+    "kyzylzharma",
+    "dosan"
+   ],
+   "distToCenterKm": 4.79,
+   "waterSourceKm": 12.4
+  },
+  {
+   "id": "dosan",
+   "name": {
+    "kk": "Досан",
+    "ru": "Досан",
+    "en": "Dosan"
+   },
+   "bank": "right",
+   "center": [
+    65.55548,
+    44.88378
+   ],
+   "anchor": [
+    65.56558,
+    44.89624
+   ],
+   "areaKm2": 7.43,
+   "buildings": 169,
+   "byClass": {
+    "r": 165,
+    "m": 3,
+    "e": 1,
+    "h": 0,
+    "i": 0,
+    "p": 0,
+    "c": 0
+   },
+   "floorArea": 44312,
+   "resFloorArea": 35284,
+   "population": 1404,
+   "energyMW": 0.82,
+   "waterM3": 335,
+   "peakTrips": 225,
+   "roadLaneKm": 21.1,
+   "maxHeight": 10,
+   "constructionBuildings": 0,
+   "constructionResidents": 0,
+   "infra": {},
+   "neighbors": [
+    "karauyltobe",
+    "nauryz"
+   ],
+   "distToCenterKm": 6.15,
+   "waterSourceKm": 15.34
+  },
+  {
+   "id": "kubas",
+   "name": {
+    "kk": "Қубас",
+    "ru": "Кубас",
+    "en": "Kubas"
+   },
+   "bank": "left",
+   "center": [
+    65.38175,
+    44.86937
+   ],
+   "anchor": [
+    65.36814,
+    44.89567
+   ],
+   "areaKm2": 10.53,
+   "buildings": 178,
+   "byClass": {
+    "r": 178,
+    "m": 0,
+    "e": 0,
+    "h": 0,
+    "i": 0,
+    "p": 0,
+    "c": 0
+   },
+   "floorArea": 20281,
+   "resFloorArea": 20281,
+   "population": 807,
+   "energyMW": 0.42,
+   "waterM3": 169,
+   "peakTrips": 105,
+   "roadLaneKm": 0,
+   "maxHeight": 6,
+   "constructionBuildings": 0,
+   "constructionResidents": 0,
+   "infra": {},
+   "neighbors": [
+    "solzhagalau",
+    "makhambetov"
+   ],
+   "distToCenterKm": 10.05,
+   "waterSourceKm": 5.93
+  },
+  {
+   "id": "geologtar",
+   "name": {
+    "kk": "Геологтар",
+    "ru": "Геологов",
+    "en": "Geologtar"
+   },
+   "bank": "right",
+   "center": [
+    65.37276,
+    44.92517
+   ],
+   "anchor": [
+    65.37437,
+    44.92226
+   ],
+   "areaKm2": 2.01,
+   "buildings": 182,
+   "byClass": {
+    "r": 177,
+    "m": 2,
+    "e": 1,
+    "h": 0,
+    "i": 1,
+    "p": 1,
+    "c": 0
+   },
+   "floorArea": 40051,
+   "resFloorArea": 30349,
+   "population": 1208,
+   "energyMW": 0.74,
+   "waterM3": 298,
+   "peakTrips": 206,
+   "roadLaneKm": 38.2,
+   "maxHeight": 10,
+   "constructionBuildings": 0,
+   "constructionResidents": 0,
+   "infra": {
+    "water_tower": 1
+   },
+   "neighbors": [
+    "talsuat",
+    "titov"
+   ],
+   "distToCenterKm": 13.81,
+   "waterSourceKm": 0.5
+  },
+  {
+   "id": "talsuat",
+   "name": {
+    "kk": "Талсуат",
+    "ru": "Талсуат",
+    "en": "Talsuat"
+   },
+   "bank": "right",
+   "center": [
+    65.36421,
+    44.92498
+   ],
+   "anchor": [
+    65.35986,
+    44.92338
+   ],
+   "areaKm2": 0.41,
+   "buildings": 95,
+   "byClass": {
+    "r": 91,
+    "m": 3,
+    "e": 0,
+    "h": 0,
+    "i": 0,
+    "p": 1,
+    "c": 0
+   },
+   "floorArea": 22507,
+   "resFloorArea": 17707,
+   "population": 705,
+   "energyMW": 0.43,
+   "waterM3": 169,
+   "peakTrips": 117,
+   "roadLaneKm": 0,
+   "maxHeight": 6,
+   "constructionBuildings": 0,
+   "constructionResidents": 0,
+   "infra": {
+    "power_plant": 1
+   },
+   "neighbors": [
+    "geologtar",
+    "titov"
+   ],
+   "distToCenterKm": 14.31,
+   "waterSourceKm": 0.49
+  },
+  {
+   "id": "solzhagalau",
+   "name": {
+    "kk": "Сол жағалау",
+    "ru": "Левый берег",
+    "en": "Left Bank"
+   },
+   "bank": "left",
+   "center": [
+    65.48072,
+    44.82802
+   ],
+   "anchor": [
+    65.4778,
+    44.82465
+   ],
+   "areaKm2": 1.88,
+   "buildings": 137,
+   "byClass": {
+    "r": 91,
+    "m": 35,
+    "e": 0,
+    "h": 0,
+    "i": 0,
+    "p": 0,
+    "c": 11
+   },
+   "floorArea": 464979,
+   "resFloorArea": 355765,
+   "population": 14158,
+   "energyMW": 8.9,
+   "waterM3": 3519,
+   "peakTrips": 2535,
+   "roadLaneKm": 29,
+   "maxHeight": 29,
+   "constructionBuildings": 11,
+   "constructionResidents": 3527,
+   "infra": {
+    "kindergarten": 1,
+    "school": 1,
+    "university": 1
+   },
+   "neighbors": [
+    "makhambetov",
+    "kubas"
+   ],
+   "distToCenterKm": 2.41,
+   "waterSourceKm": 13.68
+  },
+  {
+   "id": "nauryz",
+   "name": {
+    "kk": "Наурыз",
+    "ru": "Наурыз",
+    "en": "Nauryz"
+   },
+   "bank": "right",
+   "center": [
+    65.53932,
+    44.85575
+   ],
+   "anchor": [
+    65.546,
+    44.84641
+   ],
+   "areaKm2": 9.93,
+   "buildings": 4688,
+   "byClass": {
+    "r": 4621,
+    "m": 63,
+    "e": 3,
+    "h": 1,
+    "i": 0,
+    "p": 0,
+    "c": 0
+   },
+   "floorArea": 870397,
+   "resFloorArea": 688677,
+   "population": 27406,
+   "energyMW": 16.6,
+   "waterM3": 6645,
+   "peakTrips": 4634,
+   "roadLaneKm": 63.7,
+   "maxHeight": 13,
+   "constructionBuildings": 0,
+   "constructionResidents": 0,
+   "infra": {
+    "school": 3,
+    "substation": 1
+   },
+   "neighbors": [
+    "ortalyk",
+    "shugyla"
+   ],
+   "distToCenterKm": 3.19,
+   "waterSourceKm": 15.34
+  },
+  {
+   "id": "makhambetov",
+   "name": {
+    "kk": "Махамбетов",
+    "ru": "Махамбетова",
+    "en": "Makhambetov"
+   },
+   "bank": "left",
+   "center": [
+    65.47534,
+    44.7675
+   ],
+   "anchor": [
+    65.48181,
+    44.76499
+   ],
+   "areaKm2": 6.1,
+   "buildings": 2321,
+   "byClass": {
+    "r": 2308,
+    "m": 11,
+    "e": 0,
+    "h": 0,
+    "i": 1,
+    "p": 1,
+    "c": 0
+   },
+   "floorArea": 273152,
+   "resFloorArea": 241050,
+   "population": 9593,
+   "energyMW": 5.44,
+   "waterM3": 2175,
+   "peakTrips": 1449,
+   "roadLaneKm": 42.2,
+   "maxHeight": 10,
+   "constructionBuildings": 0,
+   "constructionResidents": 0,
+   "infra": {
+    "park": 4,
+    "airport": 1,
+    "supermarket": 1
+   },
+   "neighbors": [
+    "solzhagalau",
+    "kubas"
+   ],
+   "distToCenterKm": 8.63,
+   "waterSourceKm": 19.12
+  }
+ ],
+ "bridges": [
+  {
+   "id": "bridge-1",
+   "name": null,
+   "lanes": 4,
+   "capacity": 5200,
+   "center": [
+    65.58251,
+    44.75973
+   ],
+   "coords": [
+    [
+     65.58324,
+     44.76067
+    ],
+    [
+     65.58179,
+     44.75878
+    ]
+   ],
+   "heads": [
+    "tasboget",
+    "makhambetov"
+   ],
+   "lengthM": 239,
+   "osmIds": [
+    298822405,
+    298822402
+   ]
+  },
+  {
+   "id": "bridge-2",
+   "name": null,
+   "lanes": 4,
+   "capacity": 5200,
+   "center": [
+    65.53658,
+    44.76332
+   ],
+   "coords": [
+    [
+     65.53742,
+     44.76394
+    ],
+    [
+     65.53574,
+     44.7627
+    ]
+   ],
+   "heads": [
+    "koktobe",
+    "makhambetov"
+   ],
+   "lengthM": 191,
+   "osmIds": [
+    117503466
+   ]
+  },
+  {
+   "id": "bridge-3",
+   "name": null,
+   "lanes": 4,
+   "capacity": 5200,
+   "center": [
+    65.50795,
+    44.78184
+   ],
+   "coords": [
+    [
+     65.50651,
+     44.78057
+    ],
+    [
+     65.50939,
+     44.78312
+    ]
+   ],
+   "heads": [
+    "makhambetov",
+    "syrdariya"
+   ],
+   "lengthM": 364,
+   "osmIds": [
+    113615046
+   ]
+  },
+  {
+   "id": "bridge-4",
+   "name": null,
+   "lanes": 4,
+   "capacity": 5200,
+   "center": [
+    65.49472,
+    44.82465
+   ],
+   "coords": [
+    [
+     65.49215,
+     44.82476
+    ],
+    [
+     65.4973,
+     44.82453
+    ]
+   ],
+   "heads": [
+    "solzhagalau",
+    "ortalyk"
+   ],
+   "lengthM": 407,
+   "osmIds": [
+    531185446,
+    531185447
+   ]
+  }
+ ],
+ "river": [
+  [
+   65.63799,
+   44.75312
+  ],
+  [
+   65.62737,
+   44.74315
+  ],
+  [
+   65.6249,
+   44.74196
+  ],
+  [
+   65.62275,
+   44.74126
+  ],
+  [
+   65.62028,
+   44.74093
+  ],
+  [
+   65.6258,
+   44.75173
+  ],
+  [
+   65.61248,
+   44.74236
+  ],
+  [
+   65.6089,
+   44.74252
+  ],
+  [
+   65.60016,
+   44.74032
+  ],
+  [
+   65.59374,
+   44.74041
+  ],
+  [
+   65.58932,
+   44.74225
+  ],
+  [
+   65.58713,
+   44.74599
+  ],
+  [
+   65.58783,
+   44.75024
+  ],
+  [
+   65.58893,
+   44.7531
+  ],
+  [
+   65.58797,
+   44.75549
+  ],
+  [
+   65.58517,
+   44.7575
+  ],
+  [
+   65.58027,
+   44.76063
+  ],
+  [
+   65.5756,
+   44.76041
+  ],
+  [
+   65.57211,
+   44.75911
+  ],
+  [
+   65.56699,
+   44.75731
+  ],
+  [
+   65.54869,
+   44.75548
+  ],
+  [
+   65.54263,
+   44.7567
+  ],
+  [
+   65.54273,
+   44.75881
+  ],
+  [
+   65.54301,
+   44.75966
+  ],
+  [
+   65.54169,
+   44.76086
+  ],
+  [
+   65.53778,
+   44.76247
+  ],
+  [
+   65.52543,
+   44.77086
+  ],
+  [
+   65.50556,
+   44.78435
+  ],
+  [
+   65.49522,
+   44.79344
+  ],
+  [
+   65.49123,
+   44.80258
+  ],
+  [
+   65.4935,
+   44.80998
+  ],
+  [
+   65.49401,
+   44.8176
+  ],
+  [
+   65.49461,
+   44.82637
+  ],
+  [
+   65.49303,
+   44.83495
+  ],
+  [
+   65.47784,
+   44.83708
+  ],
+  [
+   65.46505,
+   44.83817
+  ],
+  [
+   65.45612,
+   44.83884
+  ],
+  [
+   65.45196,
+   44.84378
+  ],
+  [
+   65.45704,
+   44.85247
+  ],
+  [
+   65.44651,
+   44.86014
+  ],
+  [
+   65.42874,
+   44.86403
+  ],
+  [
+   65.42149,
+   44.87206
+  ],
+  [
+   65.4195,
+   44.87369
+  ],
+  [
+   65.41596,
+   44.87302
+  ],
+  [
+   65.41301,
+   44.87251
+  ],
+  [
+   65.41078,
+   44.87134
+  ],
+  [
+   65.40906,
+   44.87022
+  ],
+  [
+   65.40725,
+   44.86971
+  ],
+  [
+   65.40491,
+   44.86925
+  ],
+  [
+   65.40503,
+   44.87232
+  ],
+  [
+   65.40341,
+   44.87232
+  ],
+  [
+   65.4019,
+   44.87255
+  ],
+  [
+   65.39639,
+   44.87091
+  ],
+  [
+   65.39522,
+   44.87216
+  ],
+  [
+   65.39488,
+   44.8732
+  ],
+  [
+   65.39515,
+   44.8757
+  ],
+  [
+   65.39629,
+   44.88081
+  ],
+  [
+   65.39152,
+   44.88723
+  ],
+  [
+   65.37177,
+   44.89838
+  ],
+  [
+   65.36685,
+   44.90326
+  ],
+  [
+   65.36348,
+   44.90881
+  ],
+  [
+   65.36106,
+   44.91054
+  ]
+ ],
+ "plannedBridge": {
+  "coords": [
+   [
+    65.48808,
+    44.83598
+   ],
+   [
+    65.48982,
+    44.83878
+   ]
+  ],
+  "lengthM": 340,
+  "anchorStreet": "Тоқтыбаев көшесі",
+  "heads": [
+   "solzhagalau",
+   "ortalyk"
+  ]
+ },
+ "infraCounts": {
+  "school": 50,
+  "supermarket": 23,
+  "police": 4,
+  "rail_station": 3,
+  "substation": 7,
+  "hospital": 15,
+  "bus_station": 2,
+  "park": 37,
+  "university": 10,
+  "fire_station": 6,
+  "mall": 12,
+  "stadium": 3,
+  "kindergarten": 10,
+  "water_tower": 1,
+  "airport": 1,
+  "power_plant": 3
+ },
+ "powerPlants": [
+  {
+   "id": "w1095870404",
+   "name": "жылу  қазандығы",
+   "coord": [
+    65.48279,
+    44.8945
+   ]
+  },
+  {
+   "id": "w1217202998",
+   "name": "Kyzylorda Power Plant",
+   "coord": [
+    65.45799,
+    44.86556
+   ]
+  },
+  {
+   "id": "w1454136508",
+   "name": null,
+   "coord": [
+    65.3608,
+    44.92306
+   ]
+  }
+ ],
+ "substations": [
+  {
+   "id": "n2728159658",
+   "name": null,
+   "voltage": null,
+   "coord": [
+    65.54546,
+    44.78296
+   ],
+   "district": "koktobe"
+  },
+  {
+   "id": "w398374663",
+   "name": "Кызылординская",
+   "voltage": "220000",
+   "coord": [
+    65.55318,
+    44.84615
+   ],
+   "district": "nauryz"
+  },
+  {
+   "id": "w752189266",
+   "name": null,
+   "voltage": null,
+   "coord": [
+    65.5025,
+    44.85795
+   ],
+   "district": "ortalyk"
+  },
+  {
+   "id": "w1095870410",
+   "name": null,
+   "voltage": null,
+   "coord": [
+    65.48071,
+    44.89539
+   ],
+   "district": "kyzylzharma"
+  },
+  {
+   "id": "w1377315747",
+   "name": null,
+   "voltage": "220000",
+   "coord": [
+    65.45777,
+    44.86683
+   ],
+   "district": "titov"
+  },
+  {
+   "id": "w1383302767",
+   "name": "Залинейная",
+   "voltage": null,
+   "coord": [
+    65.4987,
+    44.86541
+   ],
+   "district": "ortalyk"
+  },
+  {
+   "id": "w1383307696",
+   "name": "Промышленная",
+   "voltage": null,
+   "coord": [
+    65.53584,
+    44.84229
+   ],
+   "district": "shugyla"
+  }
+ ]
+}

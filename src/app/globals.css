@@ -1,0 +1,245 @@
+@import "tailwindcss";
+
+:root {
+  /* brand: navy background, cream buttons, coral hover / selected */
+  --navy: #14213d;
+  --navy-2: #1b2b4d;
+  --cream: #f4ede0;
+  --coral: #ff6b5b;
+  --emerald: #10b981;
+  --amber: #f59e0b;
+  --crimson: #ef4444;
+  --cyan: #06b6d4;
+}
+
+html,
+body {
+  background: var(--navy);
+  color: #e2e8f0;
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
+
+body {
+  background-image:
+    radial-gradient(1200px 600px at 10% -10%, rgba(244, 237, 224, 0.06), transparent 60%),
+    radial-gradient(900px 500px at 110% 110%, rgba(255, 107, 91, 0.06), transparent 60%);
+}
+
+.glass {
+  background: linear-gradient(180deg, rgba(30, 48, 86, 0.78), rgba(20, 33, 61, 0.74));
+  border: 1px solid rgba(244, 237, 224, 0.12);
+  box-shadow:
+    0 0 0 1px rgba(255, 255, 255, 0.02) inset,
+    0 10px 30px -12px rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.ai-bar {
+  background: rgba(20, 33, 61, 0.9);
+  border: 1px solid rgba(244, 237, 224, 0.4);
+  box-shadow: 0 0 24px rgba(255, 107, 91, 0.18);
+  backdrop-filter: blur(14px);
+  animation: aiGlow 4s ease-in-out infinite;
+}
+@keyframes aiGlow {
+  0%,
+  100% {
+    box-shadow: 0 0 18px rgba(244, 237, 224, 0.12);
+  }
+  50% {
+    box-shadow: 0 0 30px rgba(255, 107, 91, 0.3);
+  }
+}
+
+/* ---------- buttons: cream, coral on hover and when selected ---------- */
+/* plain (unlayered) CSS, so it wins over Tailwind utility classes on the same element */
+.btn {
+  background: var(--cream);
+  color: var(--navy);
+  border: 1px solid rgba(20, 33, 61, 0.15);
+  transition: background-color 0.15s, color 0.15s, box-shadow 0.15s, transform 0.15s;
+  cursor: pointer;
+}
+.btn:hover:not(:disabled),
+.btn:focus-visible {
+  background: var(--coral);
+  color: var(--navy);
+  outline: none;
+}
+.btn.is-active,
+.btn[aria-pressed="true"] {
+  background: var(--coral);
+  color: var(--navy);
+  border-color: var(--coral);
+  box-shadow: 0 0 0 2px rgba(255, 107, 91, 0.35), 0 0 14px rgba(255, 107, 91, 0.35);
+}
+.btn:active:not(:disabled) {
+  transform: translateY(1px);
+}
+.btn:disabled {
+  cursor: not-allowed;
+}
+/* small icon buttons (close, cancel, remove) */
+.btn-icon {
+  color: var(--cream);
+  transition: background-color 0.15s, color 0.15s;
+}
+.btn-icon:hover,
+.btn-icon:focus-visible {
+  background: var(--coral);
+  color: var(--navy);
+  outline: none;
+}
+/* mobile bottom tabs */
+.btn-tab {
+  color: rgba(244, 237, 224, 0.6);
+  transition: color 0.15s;
+}
+.btn-tab:hover {
+  color: var(--cream);
+}
+.btn-tab.is-active {
+  color: var(--coral);
+}
+
+/* range slider */
+.twin-range {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  border-radius: 999px;
+  background: rgba(148, 163, 184, 0.2);
+  outline: none;
+}
+.twin-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #f8fafc;
+  border: 3px solid var(--accent, #06b6d4);
+  box-shadow: 0 0 10px var(--accent, #06b6d4);
+  cursor: pointer;
+}
+.twin-range::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #f8fafc;
+  border: 3px solid var(--accent, #06b6d4);
+  box-shadow: 0 0 10px var(--accent, #06b6d4);
+  cursor: pointer;
+}
+
+/* district labels on the map */
+.district-label {
+  --c: #10b981;
+  padding: 2px 7px;
+  border-radius: 999px;
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: #f8fafc;
+  background: rgba(20, 33, 61, 0.78);
+  border: 1px solid color-mix(in srgb, var(--c) 70%, transparent);
+  box-shadow: 0 0 12px color-mix(in srgb, var(--c) 45%, transparent);
+  white-space: nowrap;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.2s;
+}
+.district-label:hover,
+.district-label.active {
+  transform: scale(1.12);
+  background: color-mix(in srgb, var(--c) 35%, rgba(20, 33, 61, 0.88));
+}
+
+/* map controls follow the button theme */
+.maplibregl-ctrl-group {
+  background: var(--cream) !important;
+  border: 1px solid rgba(20, 33, 61, 0.2);
+}
+.maplibregl-ctrl-group button + button {
+  border-top-color: rgba(20, 33, 61, 0.15) !important;
+}
+.maplibregl-ctrl-group button:hover {
+  background-color: var(--coral) !important;
+}
+/* geolocation button + user dot */
+.twin-locate {
+  display: grid !important;
+  place-items: center;
+  color: var(--navy);
+}
+.twin-locate[data-state="on"] {
+  background-color: var(--coral) !important;
+  color: var(--navy);
+}
+.twin-locate[data-state="error"] {
+  color: #b45309;
+}
+.twin-locate[data-state="wait"] svg {
+  animation: twin-spin 1.2s linear infinite;
+  color: var(--coral);
+}
+@keyframes twin-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.me-dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 9999px;
+  background: #22d3ee;
+  border: 2.5px solid #fff;
+  box-shadow: 0 0 12px rgba(34, 211, 238, 0.9);
+}
+.me-dot::after {
+  content: "";
+  position: absolute;
+  inset: -2.5px;
+  border-radius: 9999px;
+  background: rgba(34, 211, 238, 0.5);
+  animation: me-pulse 2s ease-out infinite;
+  z-index: -1;
+}
+@keyframes me-pulse {
+  from {
+    transform: scale(1);
+    opacity: 0.9;
+  }
+  to {
+    transform: scale(3.2);
+    opacity: 0;
+  }
+}
+.maplibregl-ctrl-attrib {
+  background: rgba(7, 11, 20, 0.7) !important;
+  color: #94a3b8 !important;
+}
+.maplibregl-ctrl-attrib a {
+  color: #67e8f9 !important;
+}
+.twin-popup .maplibregl-popup-content {
+  background: rgba(20, 33, 61, 0.96);
+  color: #e2e8f0;
+  border: 1px solid rgba(6, 182, 212, 0.35);
+  border-radius: 10px;
+  font-size: 12px;
+  padding: 8px 10px;
+}
+.twin-popup .maplibregl-popup-tip {
+  border-top-color: rgba(20, 33, 61, 0.96) !important;
+  border-bottom-color: rgba(20, 33, 61, 0.96) !important;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(103, 232, 249, 0.18);
+  border-radius: 999px;
+}
